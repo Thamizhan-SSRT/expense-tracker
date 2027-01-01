@@ -1,0 +1,112 @@
+
+* {
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background-image:
+        linear-gradient(
+            rgba(20, 20, 20, 0.35),
+            rgba(20, 20, 20, 0.35)
+        ),
+        url("https://images.moneycontrol.com/static-mcnews/2026/03/20260308073431_delhisaving.png?height=720&impolicy=website&width=1280");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.expense-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 50px auto;
+}
+
+h1 {
+    color: white;
+    font-size: 38px;
+}
+
+.total {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.expense-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+input, select {
+    flex: 1;
+    min-width: 120px;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+}
+
+button {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #ff7043, #e94080);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #333;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding: 15px;
+    border-left: 5px solid #8245df;
+    border-radius: 10px;
+    background: #f5f5fb;
+}
+
+.expense-item p {
+    color: #15966b;
+    font-weight: bold;
+}
+
+@media(max-width: 600px) {
+    form {
+        flex-direction: column;
+    }
+}
