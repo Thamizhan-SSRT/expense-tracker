@@ -27,6 +27,9 @@ A simple and responsive web application to track daily expenses.
 3. Run `npm install`.
 4. Run `npm start`.
 5. Open http://localhost:3000
+6. ## 🌐 Live Demo
+Check out the live application here:  
+https://expense-tracker-g45o.onrender.com/
 
 ## Developer
 Thamizhan S
